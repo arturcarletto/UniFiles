@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <WindowsSdkPackageVersion>10.0.19041.87</WindowsSdkPackageVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>0.6.0</Version>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <EnableDiagnostics>false</EnableDiagnostics>
+    <UniFilesRuntimeVersion Condition="'$(UniFilesRuntimeVersion)' == ''">$(UNIFILES_RUNTIME_VERSION)</UniFilesRuntimeVersion>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('UpdatePublicKey.xml')">
+    <EmbeddedResource Include="UpdatePublicKey.xml" LogicalName="UniFiles.UpdatePublicKey.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Smoke" />
+    <PackageReference Include="PDFsharp" Version="[6.2.4]" />
+    <PackageReference Include="PdfPig" Version="[0.1.16]" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(UniFilesRuntimeVersion)' != ''">
+    <KnownFrameworkReference Update="Microsoft.NETCore.App;Microsoft.WindowsDesktop.App;Microsoft.WindowsDesktop.App.WindowsForms;Microsoft.AspNetCore.App"
+                             LatestRuntimeFrameworkVersion="$(UniFilesRuntimeVersion)" />
+    <KnownILLinkPack Update="Microsoft.NET.ILLink.Tasks" ILLinkPackVersion="$(UniFilesRuntimeVersion)" />
+  </ItemGroup>
+</Project>
+
+
+
+

@@ -1,0 +1,27 @@
+bin/
+obj/
+app/
+.vs/
+*.user
+test-results/
+UniFiles-Windows.zip
+
+# Generated builds, local dependencies and evidence; never publish operational logs.
+nuget-offline/
+UniFiles-Windows/
+UniFiles-Tecnico/
+*.zip
+*.sha256
+UniFiles-update.json
+UniFiles-update.sig
+SBOM.cdx.json
+ESTADO-DA-DISTRIBUICAO.txt
+*.dpapi
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+*.tmp
+.env
+.unifiles-update-*/

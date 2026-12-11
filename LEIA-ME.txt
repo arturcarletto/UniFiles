@@ -1,0 +1,34 @@
+﻿UniFiles
+Guia rápido para equipes administrativas da Univille
+
+O UniFiles reúne ferramentas para unir, converter, organizar e compactar PDFs no Windows. Use com documentos institucionais somente após a liberação pela Univille.
+
+Como começar
+Extraia todo o ZIP para uma pasta local fora de diretórios sincronizados. Abra UniFiles.exe. Não é necessário instalar, configurar o Windows, usar o terminal ou executar como administrador. Os documentos são processados no computador, sem envio a serviços externos. Salve os resultados com outro nome ou em outra pasta. Os originais são preservados.
+
+Unir e converter arquivos
+Em “Unir e converter”, adicione os arquivos e ajuste a ordem com “Subir” e “Descer”. Salve um PDF único para unir os itens. Para converter arquivos separadamente, marque “Um PDF por arquivo” e escolha a pasta de saída. O UniFiles aceita PDF e imagens JPEG e PNG. A conversão DOCX está desabilitada nesta distribuição portátil.
+
+Organizar páginas
+Em “Organizar páginas”, abra um PDF, selecione as páginas e mova, gire ou remova o que for necessário. Para extrair páginas, informe a numeração do original, por exemplo, 2, 5-7. Salve em um novo PDF e confira a ordem.
+
+Compactar para a SED
+Em “Reduzir tamanho”, adicione um ou mais PDFs. O tamanho original aparece na lista imediatamente. Mantenha “SED (até 10 MB)” ou escolha “Limite personalizado” e informe outro máximo em MB. Clique em “Reduzir e salvar…” e escolha um nome novo ou uma pasta para o lote.
+
+A qualidade é ajustada automaticamente. O UniFiles tenta preservar texto e estrutura, e para ao encontrar uma cópia validada dentro do limite. Se o arquivo já estiver dentro do máximo, use o original. A fila mostra o estado de cada arquivo, a redução obtida e o tamanho final das cópias salvas. A barra acompanha as páginas da etapa atual quando mensurável, e o resumo informa os resultados e o tempo decorrido. Use “Abrir resultado” para revisar a cópia.
+
+Reconstrução visual e assinaturas
+Leia o aviso antes de clicar em “Reduzir e salvar…”. O clique autoriza uma cópia visual automática de PDFs não assinados elegíveis se a compactação comum não for suficiente. A cópia transforma as páginas em imagens, perde texto selecionável, OCR, links e campos editáveis. Confira textos pequenos, valores preenchidos, carimbos e códigos. Caso precise preservar os recursos interativos, não utilize a cópia visual.
+
+O UniFiles preserva o original com assinatura criptográfica. A geração de uma cópia compactada sem assinatura exige uma confirmação específica. A cópia é identificada no nome do arquivo e nos metadados, sem marcas nas páginas. A assinatura criptográfica não é preservada. Confirme com o destinatário se ele aceita a cópia. Quando a assinatura for exigida, use o original. Um campo de assinatura vazio pode continuar editável na compactação comum. Uma assinatura manuscrita incorporada à página é conteúdo visual. Em PDFs não assinados, anexos e anotações potencialmente essenciais bloqueiam a reconstrução automática. Em PDFs assinados, a confirmação autoriza apenas uma cópia das páginas: anexos não são incluídos e comentários ou anotações podem não aparecer. Não use a cópia se esses elementos forem necessários.
+
+Se algo der errado
+• Arquivo já dentro do limite: use o original.
+• Meta não atingida: consulte “Diagnóstico” e veja os tamanhos e motivos. Só envie à SED se o arquivo atender ao limite.
+• Arquivo protegido, ilegível ou com formulário incompatível: solicite uma cópia compatível à origem.
+• Falha ao salvar: escolha outra pasta local com espaço e permissão de gravação.
+• DOCX indisponível: obtenha uma cópia PDF por um fluxo autorizado pela Univille.
+• Para interromper o lote, use “Cancelar operação”. As cópias já concluídas permanecem disponíveis.
+
+Atualizar o UniFiles
+No menu “Ajuda”, clique em “Verificar atualizações…” para consultar o GitHub. Se houver uma versão mais recente, confirme o download e a atualização. O aplicativo fecha e reabre; as filas são limpas, mas os documentos originais permanecem intactos. Use uma pasta local com permissão de gravação e mantenha o ZIP extraído. Nenhum documento é enviado. Apenas a função de atualização utiliza internet. Se estiver sem acesso à rede, continue usando normalmente. Caso a atualização falhe, solicite ajuda à TI e não apague a pasta de recuperação.
